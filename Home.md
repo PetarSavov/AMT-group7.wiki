@@ -1,6 +1,7 @@
 Welcome to the AMT-group7 wiki!
 
 **Introduction**
+
 A shooter-adventure-platform game with a story, where the main character tries to catch their runaway pet. Our hero will be fighting aliens in space, racing for objectives on spaceships and navigating mazes on planets’ surfaces. Our inspiration is Space Invaders meeting Super Mario and Hill Climb Racing for a platform world with monsters to kill. The targeted platform is PC. We will have basic movement system (go, jump) which is controlled by arrows and space bar. The game could be played daily in small sessions or in one sit through all.
 
 **Genre **
